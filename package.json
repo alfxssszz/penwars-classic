@@ -1,0 +1,12 @@
+{
+  "name": "penwars",
+  "version": "2.0.0",
+  "description": "3D multiplayer classroom pen-flicking battle game with real rigid-body physics.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
